@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos - FutMobile</title>
+    <style>
+       
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #f9f9f9; color: #333; }
+
+        header { background: #1a1a1a; color: white; padding: 15px; text-align: center; }
+        
+        nav { background: #333; display: flex; justify-content: center; position: sticky; top: 0; }
+        nav a { color: white; padding: 12px 15px; text-decoration: none; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; }
+        nav a.active { color: #007bff; border-bottom: 2px solid #007bff; }
+
+        .container { width: 95%; max-width: 500px; margin: 15px auto; }
+
+       
+        .match-item {
+            background: white;
+            padding: 15px;
+            margin-bottom: 8px;
+            border-radius: 6px;
+           
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .teams {
+            font-size: 1rem;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .info {
+            font-size: 0.8rem;
+            color: #666;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .date { color: #000; font-weight: 500; }
+        .stadium { font-style: italic; }
+
+        .divider { color: #ccc; margin: 0 5px; }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FutMobile </h1>
+</header>
+
+<nav>
+    
+    <a href="tabela.html">Tabela</a>
+    <a href="jogos.html" class="active">Jogos</a>
+</nav>
+
+<div class="container">
+
+    <div class="match-item">
+        <div class="teams">
+            <span>Flamengo</span>
+            <span class="divider">x</span>
+            <span>Palmeiras</span>
+        </div>
+        <div class="info">
+            <span class="date">Sáb, 16:00</span>
+            <span class="stadium">Maracanã</span>
+        </div>
+    </div>
+
+    <div class="match-item">
+        <div class="teams">
+            <span>Botafogo</span>
+            <span class="divider">x</span>
+            <span>Vasco</span>
+        </div>
+        <div class="info">
+            <span class="date">Sáb, 18:30</span>
+            <span class="stadium">Nilton Santos</span>
+        </div>
+    </div>
+
+    <div class="match-item">
+        <div class="teams">
+            <span>Corinthians</span>
+            <span class="divider">x</span>
+            <span>São Paulo</span>
+        </div>
+        <div class="info">
+            <span class="date">Dom, 11:00</span>
+            <span class="stadium">Neo Química Arena</span>
+        </div>
+    </div>
+
+    <div class="match-item">
+        <div class="teams">
+            <span>Cruzeiro</span>
+            <span class="divider">x</span>
+            <span>Atlético-MG</span>
+        </div>
+        <div class="info">
+            <span class="date">Dom, 16:00</span>
+            <span class="stadium">Mineirão</span>
+        </div>
+    </div>
+
+    <div class="match-item">
+        <div class="teams">
+            <span>Internacional</span>
+            <span class="divider">x</span>
+            <span>Grêmio</span>
+        </div>
+        <div class="info">
+            <span class="date">Dom, 16:00</span>
+            <span class="stadium">Beira-Rio</span>
+        </div>
+    </div>
+
+    <div class="match-item">
+        <div class="teams">
+            <span>Fortaleza</span>
+            <span class="divider">x</span>
+            <span>Bahia</span>
+        </div>
+        <div class="info">
+            <span class="date">Dom, 18:30</span>
+            <span class="stadium">Castelão</span>
+        </div>
+    </div>
+
+    <div class="match-item">
+        <div class="teams">
+            <span>Fluminense</span>
+            <span class="divider">x</span>
+            <span>Santos</span>
+        </div>
+        <div class="info">
+            <span class="date">Seg, 20:00</span>
+            <span class="stadium">Maracanã</span>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

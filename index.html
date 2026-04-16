@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutMobile - O Coração do Futebol</title>
+    
+    <style>
+        /* Centralização de estilos e cores (Design System Simples) */
+        :root {
+            --primary-color: #007bff;
+            --primary-hover: #0056b3;
+            --white: #ffffff;
+            --text-shadow: rgba(0, 0, 0, 0.5);
+            --transition: all 0.3s ease;
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; 
+        }
+
+        body, html { 
+            height: 100%; 
+            overflow: hidden; /* Evita scrolls desnecessários na landing page */
+        }
+
+        /* Hero Section com Overlay mais suave */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 20px;
+            
+            /* Background com tratamento de imagem */
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Tipografia Humanizada */
+        h1 { 
+            font-size: clamp(2.5rem, 8vw, 4rem); /* Responsividade automática */
+            margin-bottom: 10px; 
+            font-weight: 800;
+            text-shadow: 2px 2px 10px var(--text-shadow);
+        }
+
+        p { 
+            font-size: 1.2rem; 
+            margin-bottom: 40px; 
+            color: rgba(255, 255, 255, 0.9); 
+            max-width: 500px;
+            text-shadow: 1px 1px 5px var(--text-shadow);
+        }
+
+        /* Container de Ações */
+        .btn-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+            max-width: 320px;
+        }
+
+        /* Botões Estilizados e Interativos */
+        .btn {
+            padding: 18px;
+            border-radius: 12px; /* Border-radius mais moderno que o pílula total */
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+        }
+
+        .btn-primary { 
+            background-color: var(--primary-color); 
+            color: var(--white); 
+            border: none; 
+            box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+        }
+
+        .btn-outline { 
+            background-color: rgba(255, 255, 255, 0.1); 
+            color: var(--white); 
+            border: 2px solid var(--white); 
+            backdrop-filter: blur(5px); /* Efeito de vidro moderno */
+        }
+
+        .btn-outline:hover {
+            background-color: var(--white);
+            color: #000;
+            transform: translateY(-2px);
+        }
+        
+        .btn:active { 
+            transform: scale(0.98); 
+        }
+
+        /* Assinatura no rodapé */
+        .footer-brand { 
+            position: absolute; 
+            bottom: 30px; 
+            font-size: 0.85rem; 
+            opacity: 0.6; 
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+    </style>
+</head>
+<body>
+
+    <main class="hero">
+        <h1>FutMobile</h1>
+        <p>Acompanhe cada lance, tabela e resultado do campeonato em tempo real.</p>
+
+        <nav class="btn-container">
+            <a href="tabela.html" class="btn btn-primary">Ver Classificação</a>
+            <a href="jogos.html" class="btn btn-outline">Próximos Jogos</a>
+        </nav>
+
+        <footer class="footer-brand">
+            &copy; 2026 FutMobile Pro
+        </footer>
+    </main>
+
+</body>
+</html>

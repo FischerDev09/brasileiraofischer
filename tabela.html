@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classificação Completa - FutMobile</title>
+    <style>
+       
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+        
+        body { background-color: #f0f2f5; color: #333; line-height: 1.6; }
+
+        header { background: #1a1a1a; color: white; padding: 15px; text-align: center; }
+        
+        nav { background: #333; display: flex; justify-content: center; sticky; top: 0; z-index: 100; }
+        nav a { color: white; padding: 12px 20px; text-decoration: none; font-size: 0.9rem; font-weight: bold; }
+        nav a.active { border-bottom: 3px solid #007bff; color: #007bff; }
+
+        .container { width: 100%; max-width: 600px; margin: 0 auto; padding: 10px; }
+        
+        h2 { margin: 15px 5px; font-size: 1.1rem; color: #444; text-transform: uppercase; }
+
+        
+        .table-wrapper {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow-x: auto; 
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 350px; 
+        }
+
+        th {
+            background: #f8f9fa;
+            padding: 12px 8px;
+            font-size: 0.75rem;
+            color: #888;
+            border-bottom: 2px solid #eee;
+            text-align: center;
+        }
+
+        td {
+            padding: 12px 8px;
+            text-align: center;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 0.9rem;
+        }
+
+     
+        .team-cell {
+            text-align: left;
+            padding-left: 15px;
+            font-weight: 600;
+            color: #222;
+            position: sticky;
+            left: 0;
+            background: white;
+            border-right: 1px solid #eee;
+        }
+
+      
+        tr:nth-child(-n+4) 
+        
+        .team-cell { border-left: 4px solid #4caf50; }
+        
+        
+      
+
+        .pts { font-weight: 800; color: #000; background: #f9f9f9; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FutMobile</h1>
+</header>
+
+<nav>
+    <a href="tabela.html" class="active">TABELA</a>
+    <a href="jogos.html">JOGOS</a>
+    
+</nav>
+
+<div class="container">
+    <h2>Série A - Classificação</h2>
+    
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th class="team-cell">TIME</th>
+                    <th>P</th>
+                    <th>V</th>
+                    <th>E</th>
+                    <th>D</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="team-cell">1. Botafogo</td><td class="pts">15</td><td>5</td><td>0</td><td>0</td></tr>
+                <tr><td class="team-cell">2. Palmeiras</td><td class="pts">13</td><td>4</td><td>1</td><td>0</td></tr>
+                <tr><td class="team-cell">3. Flamengo</td><td class="pts">12</td><td>4</td><td>0</td><td>1</td></tr>
+                <tr><td class="team-cell">4. Fortaleza</td><td class="pts">10</td><td>3</td><td>1</td><td>1</td></tr>
+                <tr><td class="team-cell">5. São Paulo</td><td class="pts">9</td><td>3</td><td>0</td><td>2</td></tr>
+                <tr><td class="team-cell">6. Internacional</td><td class="pts">9</td><td>3</td><td>0</td><td>2</td></tr>
+                <tr><td class="team-cell">7. Cruzeiro</td><td class="pts">8</td><td>2</td><td>2</td><td>1</td></tr>
+                <tr><td class="team-cell">8. Bahia</td><td class="pts">8</td><td>2</td><td>2</td><td>1</td></tr>
+                <tr><td class="team-cell">9. Atlético-MG</td><td class="pts">7</td><td>2</td><td>1</td><td>2</td></tr>
+                <tr><td class="team-cell">10. Vasco</td><td class="pts">7</td><td>2</td><td>1</td><td>2</td></tr>
+                <tr><td class="team-cell">11. Bragantino</td><td class="pts">6</td><td>2</td><td>0</td><td>3</td></tr>
+                <tr><td class="team-cell">12. Athletico-PR</td><td class="pts">6</td><td>2</td><td>0</td><td>3</td></tr>
+                <tr><td class="team-cell">13. Juventude</td><td class="pts">5</td><td>1</td><td>2</td><td>2</td></tr>
+                <tr><td class="team-cell">14. Criciúma</td><td class="pts">5</td><td>1</td><td>2</td><td>2</td></tr>
+                <tr><td class="team-cell">15. Grêmio</td><td class="pts">4</td><td>1</td><td>1</td><td>3</td></tr>
+                <tr><td class="team-cell">16. Vitória</td><td class="pts">4</td><td>1</td><td>1</td><td>3</td></tr>
+                <tr><td class="team-cell">17. Corinthians</td><td class="pts">3</td><td>1</td><td>0</td><td>4</td></tr>
+                <tr><td class="team-cell">18. Fluminense</td><td class="pts">2</td><td>0</td><td>2</td><td>3</td></tr>
+                <tr><td class="team-cell">19. Cuiabá</td><td class="pts">1</td><td>0</td><td>1</td><td>4</td></tr>
+                <tr><td class="team-cell">20. Atlético-GO</td><td class="pts">0</td><td>0</td><td>0</td><td>5</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
